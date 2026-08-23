@@ -57,7 +57,7 @@
     border-color: #bd1f1f;
 }
 
-/* Custom borders for different screen sizes */
+/* Large screens (lg and up) */
 @media (min-width: 992px) {
 
     .my-background-lg {
@@ -70,25 +70,24 @@
         font-family: 'Great Vibes', cursive;
     }
 
-    /* Large screens (lg and up) */
-    .guitar-border-lg {
+    .item-one-lg {
         border-right: 2px solid #842029;
     }
 
-    .minecraft-border-lg {
+    .item-three-lg {
         border-left: 2px solid #842029;
     }
 }
 
+/* Medium screens (md) */
 @media (min-width: 768px) and (max-width: 991.98px) {
 
-    /* Medium screens (md) */
-    .guitar-border-md {
+    .item-one-md {
         border-right: 2px solid #842029;
         border-bottom: 2px solid #842029;
     }
 
-    .working-out-border-md {
+    .item-two-md {
         border-bottom: 2px solid #842029;
 
     }
@@ -113,14 +112,14 @@
     }
 }
 
+/* Small screens (sm and below) */
 @media (max-width: 767.98px) {
 
-    /* Small screens (sm and below) */
-    .guitar-border-sm {
+    .item-one-sm {
         border-bottom: 2px solid #842029;
     }
 
-    .minecraft-border-sm {
+    .item-three-sm {
         border-top: 2px solid #842029;
     }
 
